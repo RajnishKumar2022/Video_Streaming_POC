@@ -60,7 +60,7 @@ export const VideoPlayer = (props) => {
   return (
     <div
       data-vjs-player
-      style={{ width: "600px" }}
+      style={{ width: "300px" }}
     >
       <div ref={videoRef} />
     </div>
